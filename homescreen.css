@@ -1,0 +1,135 @@
+body {
+  padding: 0.5%;
+  background-color:white;   
+  font-family: sans-serif;
+}
+
+.grid-container div .ChatHomeScreen {
+  height: 80vh;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 5% 30% 65%; /* Equal widths */
+  gap: 10px;
+}
+
+.grid-container .navigation {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  background-color: aqua;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.grid-container .ChatHomeScreen {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  background-color: aqua;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+.grid-container .chatScreen {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  /* text-align: center; */
+  border-radius: 20px;
+  background-color: aqua;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+.ChatHomeScreen input {
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  font-size: 30px;
+  padding: 10px;
+  margin: 8px;
+}
+
+.chatContainer {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  background-color: aqua;
+  height: 70%;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.chatScreen {
+  display: grid;
+  grid-template-rows: 15% 85% ; /* Equal widths */
+
+  /* gap: 10px; */
+}
+
+.chatScreen .screen1 {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 1%;
+  padding: 20px;
+  text-align: center;
+  border-radius: 20px;
+  background-color: aqua;
+  /* height: 20%; */
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+.chatScreen .screen2 {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+   margin: 1%;
+  text-align: center;
+  border-radius: 20px;
+  background-color: aqua;
+  /* height: 60%; */
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+ .screen3 {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+   margin: 1%;
+  text-align: center;
+  border-radius: 20px;
+  background-color: aqua;
+  /* height: 20%; */
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
