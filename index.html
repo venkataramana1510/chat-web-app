@@ -28,11 +28,41 @@
             d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"
           />
         </svg>
-        <input type="text" placeholder="email" title="Email" />
-        <input type="password" placeholder="password" title="Password" />
+        <input class="userName" type="text" placeholder="email" title="Email" />
+        <input class="password" type="password" placeholder="password" title="Password" />
         <a>Forget password ?</a>
       </form>
-      <button>Login</button>
+        <p class="errorMessage"></p>
+        <button id="loginButton">Login</button>
+
     </div>
+    <script>
+      let loginButtonElement = document.getElementById("loginButton");
+      let userNameValue ="";
+      let passwordValue ="";
+      console.log(loginButtonElement);
+      loginButtonElement.onclick = () =>{
+        const userNameElement = document.getElementsByClassName("userName")[0];
+        userNameValue = userNameElement.value;
+        console.log(userNameValue);
+        const passwordElement = document.getElementsByClassName("password")[0];
+        const erroeMessageElemet = document.getElementsByClassName("errorMessage")[0];
+        passwordValue = passwordElement.value;
+        if (userNameValue != "" && passwordValue != ""){
+             console.log(userNameValue,passwordValue);
+             
+              if (userNameValue=="venu" && passwordValue=="0507"){
+                window.location.replace("homescreen.html");
+              }
+              else{
+                 erroeMessageElemet.textContent ="InValid Credentials"; 
+              }
+        }else{
+           erroeMessageElemet.textContent ="⚠️ Please enter all fields"; 
+         
+        }
+        
+      }
+    </script>
   </body>
 </html>
